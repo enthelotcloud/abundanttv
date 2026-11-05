@@ -26,7 +26,7 @@ new class extends Component
                     <img src="{{ asset('logo.png') }}" alt="Abundant TV" class="h-10 w-auto object-contain" />
                     <div class="flex flex-col justify-center">
                         <span class="text-xl font-black tracking-tighter text-zinc-900 dark:text-white">
-                            Abundant<span class="text-cyan-500">TV</span>
+                            Abundant Life <span class="text-cyan-500">TV</span>
                         </span>
                         <span class="text-[9px] font-bold uppercase tracking-[0.2em] text-zinc-500 dark:text-zinc-400">
                             Gospel & Entertainment

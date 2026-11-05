@@ -21,7 +21,7 @@ new class extends Component
 
             <div class="flex flex-col justify-center">
                 <span class="text-xl font-black tracking-tighter text-zinc-900 dark:text-white sm:text-2xl">
-                    Abundant<span class="text-cyan-500">TV</span>
+                    Abundant Life <span class="text-cyan-500">TV</span>
                 </span>
                 <span class="text-[9px] font-bold uppercase tracking-[0.2em] text-zinc-500 dark:text-zinc-400 group-hover:text-cyan-600 dark:group-hover:text-cyan-400 transition-colors">
                     Gospel & Entertainment
